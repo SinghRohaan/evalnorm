@@ -10,7 +10,7 @@ readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
 authors = [{ name = "Rohaan Singh" }]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = []
 keywords = ["llm", "evaluation", "benchmark", "multilingual", "unicode", "indic", "normalization"]
 classifiers = [
